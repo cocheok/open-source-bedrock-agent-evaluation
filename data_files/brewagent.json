@@ -1,0 +1,10 @@
+{
+    "Trajectory0": [
+        {
+            "question_id": 0,
+            "question_type": "RAG",
+            "question": "What are the main ingredients of beer?",
+            "ground_truth": "Water, hops, yeast and malt"
+        }
+    ]
+}
